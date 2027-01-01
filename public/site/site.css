@@ -34,3 +34,42 @@ details::details-content{height:0;overflow:clip;transition:height .35s ease,cont
 @keyframes mo-show{to{visibility:visible}}
 @keyframes mo-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -2px 0 0)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}details::details-content,.pk-pick img,.pk-links a,#recipes{transition:none}}
+
+/* fonts are our own files, so no other company sees who visits */
+@font-face{font-family:Fraunces;font-weight:100 900;font-display:swap;src:url(/site/fonts/fraunces.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-weight:100 900;font-display:swap;src:url(/site/fonts/fraunces-rupee.woff2) format("woff2");unicode-range:U+20B9,U+2153}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(/site/fonts/fraunces-italic.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url(/site/fonts/jakarta.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;font-display:swap;src:url(/site/fonts/jakarta-rupee.woff2) format("woff2");unicode-range:U+20B9,U+2153}
+
+/* footer */
+.ft{position:relative;background:#14251A;color:#FFF8E6;font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow:hidden}
+.ft a{color:inherit;text-decoration:none}.ft a:hover{color:#FEA680;text-decoration:underline;text-underline-offset:5px}
+.ft a:focus-visible{outline:3px solid #FEA680;outline-offset:3px}
+.ft-in{max-width:1320px;margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px) 0}
+.ft-cta{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:28px 48px;padding-bottom:clamp(44px,5vw,72px)}
+.ft-cta h2{margin:0;font:400 clamp(42px,5.6vw,80px)/.96 Fraunces,Georgia,serif;letter-spacing:-.035em;max-width:9.5em;text-wrap:balance}
+.ft-cta p{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.ft .ft-btn{background:#FEA680;color:#14251A;font-weight:600;font-size:18px;padding:16px 28px;border-radius:999px;transition:background .2s,transform .2s}.ft .ft-btn:hover{background:#FED85E;color:#14251A;text-decoration:none}.ft .ft-btn:active{transform:scale(.97)}
+.ft-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;border-top:1px solid #FFF8E6;padding:32px 0 clamp(40px,4vw,56px)}
+.ft-cols h3{margin:0 0 8px;font-size:16px;font-weight:600;color:#FEA680}
+.ft-cols ul{list-style:none;margin:0;padding:0}.ft-cols li a,.ft-base a{display:inline-block;padding:6px 0}.ft-cols li{padding:0}.ft-cols li.t{padding:6px 0}
+.ft-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;border-top:1px solid #FFF8E6;padding:18px 0 0}.ft-base p{margin:0;padding:6px 0}.ft-base span{display:flex;gap:24px}
+.ft-word{margin:clamp(20px,3vw,44px) auto -.045em;text-align:center;font:400 clamp(110px,33.5vw,640px)/.8 Fraunces,Georgia,serif;letter-spacing:-.05em;color:#FEA680;user-select:none;white-space:nowrap}
+@media (max-width:860px){.ft-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* terms and privacy pages */
+.dc{background:#FEF2D6;color:#14251A;font:17px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+.dc-top{max-width:1320px;margin:0 auto;padding:10px clamp(20px,4vw,48px);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.dc-top img{display:block;width:84px;height:84px;object-fit:contain}
+.dc-top nav{display:flex;align-items:center;gap:28px;font-weight:500}.dc-top nav a{text-decoration:none;padding:12px 0}
+.dc-top nav a.pk-btn{background:#14251A;color:#FFF8E6;font-weight:600;padding:12px 22px;border-radius:999px}
+.dc-hd{overflow:hidden}.dc-hd>div{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:32px}
+.dc-hd h1{margin:0;padding-top:40px;font:400 clamp(48px,7vw,104px)/.92 Fraunces,Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+.dc-hd p{margin:20px 0 48px;max-width:30em;font-size:19px;line-height:1.5}.dc-hd img{display:block;width:100%;height:auto}
+.dc-bd{max-width:1320px;margin:0 auto;padding:clamp(48px,6vw,88px) clamp(20px,4vw,48px) clamp(72px,8vw,120px);display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px clamp(40px,7vw,120px);align-items:start}
+.dc-nav{position:sticky;top:28px}.dc-nav h2{margin:0 0 8px;font-size:17px;font-weight:600}.dc-nav ul{list-style:none;margin:0;padding:0}.dc-nav a{display:block;padding:6px 0;text-decoration:none}.dc-nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.dc-tx{max-width:43em}.dc-tx section{border-top:1px solid #14251A;padding:22px 0 34px;scroll-margin-top:16px}
+.dc-tx h2{margin:0 0 12px;font:400 clamp(28px,3vw,38px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.03em}.dc-tx h3{margin:20px 0 4px;font-size:17px;font-weight:600}
+.dc-tx p{margin:0 0 12px}.dc-tx ul,.dc-tx ol{margin:0 0 12px;padding-left:22px}.dc-tx li{padding:3px 0}.dc-tx a{font-weight:600;text-underline-offset:4px}
+@media (max-width:860px){.dc-hd>div,.dc-bd{grid-template-columns:minmax(0,1fr)}.dc-hd>div{gap:0}.dc-hd p{margin-bottom:0}.dc-hd img{max-width:420px;margin:0 auto}.dc-nav{position:static}.dc-nav ul{columns:2;column-gap:24px}.dc-top nav a:not(.pk-btn){display:none}}

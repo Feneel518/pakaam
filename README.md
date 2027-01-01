@@ -35,8 +35,8 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 
-## Home page
+## Pages
 
-The home page is plain HTML in `public/site`: `index.html` (text), `site.css`, `site.js` (motion, prices, recipes), `img` and `motion` (animation frames). `next.config.ts` serves it at `/`.
+The pages are plain HTML in `public/site`: `index.html`, `terms.html` and `privacy.html` (text), `site.css`, `site.js` (motion, prices, recipes), `img` and `motion` (animation frames). `next.config.ts` serves them at `/`, `/terms` and `/privacy`.
 
 Prices live in two places: the box cards in `index.html` and the `boxes` list in `site.js`.

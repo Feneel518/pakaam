@@ -12,16 +12,8 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#FEF2D6",
     lang: siteConfig.language,
     icons: [
-      {
-        src: "/favicon.ico",
-        sizes: "any",
-        type: "image/x-icon",
-      },
-      {
-        src: "/images/pakaam-logo.png",
-        sizes: "512x512",
-        type: "image/png",
-      },
+      { src: "/site/icon-192.png", sizes: "192x192", type: "image/png" },
+      { src: "/site/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
   };
 }
