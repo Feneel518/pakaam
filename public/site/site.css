@@ -1,0 +1,36 @@
+img{height:auto}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#FEF2D6;overflow-x:clip}
+body{margin:0}
+a{color:inherit}a:hover{color:#A8320A}
+summary{cursor:pointer}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #14251A;outline-offset:3px}
+.pk-btn{transition:background .2s}.pk-btn:hover{background:#A8320A!important;color:#FFF8E6}
+.pk-m{display:none}
+.pk-box img{transition:transform .5s cubic-bezier(.16,1,.3,1)}.pk-box:hover img{transform:scale(1.04)}
+@media (max-width:980px){.pk-d{display:none!important}.pk-m{display:block}.pk-hero{min-height:0!important}.pk-copy{max-width:none!important;padding-top:40px!important;padding-bottom:0!important}}
+@media (max-width:760px){.pk-links{display:none!important}.pk-farm img{aspect-ratio:4/3!important}.pk-goodh{position:static!important;padding-bottom:8px!important}.pk-thumbs{display:flex!important;overflow-x:auto;padding-bottom:8px}.pk-thumbs button{flex:0 0 104px}}
+@media (prefers-reduced-motion:reduce){.pk-box img,.pk-btn{transition:none}}
+/* motion: everything below only applies when the .mo class is set (script on, reduced motion off) */
+.mo-off{display:none!important}
+.pk-btn{transition:background .2s,transform .2s}.pk-btn:active{transform:scale(.97)}
+.pk-links a{background:linear-gradient(#14251A,#14251A) 0 78%/0 2px no-repeat;transition:background-size .3s}.pk-links a:hover{background-size:100% 2px;color:#14251A}
+#recipes{transition:background-color .6s}
+.pk-pick{transition:border-color .3s}.pk-pick img{transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+:root{interpolate-size:allow-keywords}
+details::details-content{height:0;overflow:clip;transition:height .35s ease,content-visibility .35s allow-discrete}details[open]::details-content{height:auto}
+.w{display:inline-block;overflow:clip;vertical-align:top;padding:.14em .07em .24em;margin:-.14em -.07em -.24em}.w>span{display:inline-block}
+.mo [data-play]{cursor:pointer}
+@media (hover:hover){.mo .pk-pick:hover img{transform:translateY(-4px) rotate(-2deg)}}
+.mo [data-first]{visibility:hidden;animation:mo-show .3s 4s forwards}.mo [data-first].go{visibility:visible;animation:none}
+.mo .w>span{transform:translateY(125%)}.mo .in .w>span{transform:none;transition:transform .8s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i)*70ms)}
+.mo [data-wipe]{clip-path:inset(-2px 100% 0 0)}.mo [data-wipe].in{clip-path:inset(-2px -2px -2px -2px);transition:clip-path .8s cubic-bezier(.3,.7,.2,1);transition-delay:calc(var(--i)*110ms)}
+.mo [data-photo]{overflow:hidden;clip-path:inset(100% 0 0 0)}.mo [data-photo] img{transform:scale(1.25)}
+.mo [data-photo].in{clip-path:inset(0);transition:clip-path .9s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i)*130ms)}.mo [data-photo].in img{transform:none;transition:transform 1.3s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i)*130ms)}
+.mo [data-hop]{opacity:0;transform:translateY(26px) rotate(4deg)}.mo [data-hop].in{opacity:1;transform:none;transition:opacity .25s,transform .5s cubic-bezier(.2,1.5,.4,1);transition-delay:calc(var(--i)*45ms)}
+.mo [data-late]{opacity:0}.mo [data-late].in{opacity:1;transition:opacity .6s .45s}
+@keyframes mo-show{to{visibility:visible}}
+@keyframes mo-in{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -2px 0 0)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}details::details-content,.pk-pick img,.pk-links a,#recipes{transition:none}}

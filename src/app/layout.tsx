@@ -1,39 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import {
-  Fraunces,
-  Geist_Mono,
-  Metamorphous,
-  Plus_Jakarta_Sans,
-  Tiro_Devanagari_Hindi,
-} from "next/font/google";
 import "./globals.css";
 import { siteConfig, siteUrl } from "@/lib/site";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-});
-
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
-  subsets: ["latin"],
-});
-
-const metamorphous = Metamorphous({
-  variable: "--font-logo",
-  subsets: ["latin"],
-  weight: "400",
-});
-
-const tiro = Tiro_Devanagari_Hindi({
-  variable: "--font-tiro",
-  subsets: ["latin"],
-  weight: "400",
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION;
 const bingSiteVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION;
@@ -66,7 +33,7 @@ export const metadata: Metadata = {
         url: siteConfig.socialImage,
         width: 1200,
         height: 630,
-        alt: "Fresh Valsadi Kesar mangoes from Pakaam in Valsad, Gujarat",
+        alt: "Painting of ripe Kesar mangoes with the words Kesar mangoes from Valsad",
       },
     ],
   },
@@ -101,7 +68,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#143018",
+  themeColor: "#FEF2D6",
   colorScheme: "light",
 };
 
@@ -113,9 +80,9 @@ export default function RootLayout({
   return (
     <html
       lang={siteConfig.language}
-      className={`${fraunces.variable} ${metamorphous.variable} ${tiro.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
+      className="h-full antialiased"
     >
-      <body className={`${plusJakarta.className} min-h-full flex flex-col`}>
+      <body className="min-h-full flex flex-col font-sans">
         {children}
       </body>
     </html>

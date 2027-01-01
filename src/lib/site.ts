@@ -4,12 +4,12 @@ export const siteConfig = {
   name: "Pakaam",
   shortName: "Pakaam",
   title:
-    "Pakaam | Orchard-Direct Valsadi Kesar Mangoes from Valsad, Gujarat",
+    "Pakaam | Valsadi Kesar mangoes, straight from Valsad",
   description:
-    "Buy orchard-direct Valsadi Kesar mangoes from Pakaam in Valsad, Gujarat. Naturally ripened, hand-sorted mango boxes for families, gifting, and seasonal pre-orders.",
+    "Hold a box of naturally ripened Valsadi Kesar mangoes for summer 2027 with a refundable ₹199. Every box comes with a letter, a postcard, an art card and a recipe card.",
   domain: configuredSiteUrl && configuredSiteUrl.length > 0
     ? configuredSiteUrl.replace(/\/+$/, "")
-    : "https://pakaam.com",
+    : "https://www.pakaam.in",
   locale: "en_IN",
   language: "en-IN",
   region: "IN-GJ",
@@ -31,7 +31,7 @@ export const siteConfig = {
     "Kesar mango delivery Gujarat",
     "Pakaam mangoes",
   ],
-  socialImage: "/images/mangoHero.jpg",
+  socialImage: "/site/share.jpg",
 } as const;
 
 export const siteUrl = new URL(siteConfig.domain);

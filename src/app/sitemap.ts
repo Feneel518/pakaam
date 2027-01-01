@@ -5,14 +5,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: `${siteConfig.domain}/`,
-      lastModified: new Date("2026-05-07T00:00:00.000Z"),
+      lastModified: new Date("2027-01-01T00:00:00.000Z"),
       changeFrequency: "weekly",
       priority: 1,
       images: [
-        `${siteConfig.domain}/images/mangoHero.jpg`,
-        `${siteConfig.domain}/images/10.jpg`,
-        `${siteConfig.domain}/images/5.jpg`,
-        `${siteConfig.domain}/images/3.jpg`,
+        `${siteConfig.domain}/site/share.jpg`,
+        `${siteConfig.domain}/site/img/box10.webp`,
+        `${siteConfig.domain}/site/img/box5.webp`,
+        `${siteConfig.domain}/site/img/box3.webp`,
       ],
     },
   ];
