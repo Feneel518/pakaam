@@ -1,5 +1,10 @@
 import type { NextConfig } from "next";
 
+// pakaam.in/messages, /message and /society open WhatsApp (see src/app/messages/route.ts).
+// Apps that fetch a link only to draw its preview get the home page, so the mango picture shows.
+const PREVIEW_BOTS =
+  ".*(WhatsApp|facebookexternalhit|Facebot|TelegramBot|Twitterbot|LinkedInBot|Slackbot|Discordbot).*";
+
 const nextConfig: NextConfig = {
   // The pages are plain HTML in public/site, so visitors download no React code.
   async rewrites() {
@@ -8,6 +13,11 @@ const nextConfig: NextConfig = {
         { source: "/", destination: "/site/index.html" },
         { source: "/terms", destination: "/site/terms.html" },
         { source: "/privacy", destination: "/site/privacy.html" },
+        {
+          source: "/:link(messages|message|society)",
+          has: [{ type: "header", key: "user-agent", value: PREVIEW_BOTS }],
+          destination: "/site/index.html",
+        },
       ],
       afterFiles: [],
       fallback: [],
